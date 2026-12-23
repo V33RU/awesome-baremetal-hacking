@@ -389,7 +389,8 @@ Security research in this space involves:
 |------|-------------|-------|------|
 | **ChipWhisperer** | The gold standard for power analysis and voltage/clock glitching | Open source; Python API | [GitHub](https://github.com/newaetech/chipwhisperer) |
 | **ChipWhisperer Husky** | Latest CW hardware with FPGA; higher sample rates for advanced attacks | Best for AES and RSA side-channel | [NewAE](https://www.newae.com) |
-| **PicoEMP** | Low-cost EM fault injection tool on RP2040 | ~$20 DIY EMFI tool | [GitHub](https://github.com/newaetech/picoemp) |
+| **PicoEMP** | Low-cost EM fault injection tool on RP2040 | ~$20 DIY EMFI tool | [GitHub](https://github.com/newaetech/chipshouter-picoemp) |
+| **Faulty Cat** | PicoEMP-based EMFI tool with crowbar voltage glitching on the same board | Open hardware; RP2040 | [GitHub](https://github.com/ElectronicCats/faultycat) |
 | **GreatFET One** | USB-connected hardware tool for fault injection and side channel | NFC, USB, and hardware RE | [GitHub](https://github.com/greatscottgadgets/greatfet) |
 | **faultier** | Open-source voltage glitching framework by stacksmashing | Designed for repeatability | [GitHub](https://github.com/stacksmashing/faultier) |
 | **Pico-RDP-Glitcher** | RP2040-based STM32 RDP bypass glitcher | Community build; < $5 | Community |
@@ -423,7 +424,7 @@ Security research in this space involves:
 | [icicle-emu/fuzzware](https://github.com/icicle-emu/fuzzware) | Fuzzware | Icicle CPU emulation engine fork for Fuzzware |
 | [leveldown-security/SVD-Loader-Ghidra](https://github.com/leveldown-security/SVD-Loader-Ghidra) | stacksmashing | CMSIS-SVD peripheral auto-mapper for Ghidra - essential for bare metal RE |
 | [newaetech/chipwhisperer](https://github.com/newaetech/chipwhisperer) | NewAE | ChipWhisperer power analysis and fault injection platform |
-| [newaetech/picoemp](https://github.com/newaetech/picoemp) | NewAE | PicoEMP: RP2040-based low-cost EMFI tool |
+| [newaetech/chipshouter-picoemp](https://github.com/newaetech/chipshouter-picoemp) | NewAE | PicoEMP: RP2040-based low-cost EMFI tool |
 | [infobyte/draytek-arsenal](https://github.com/infobyte/draytek-arsenal) | DEF CON 32 HHV | **NEW** - Draytek firmware analysis and exploitation toolkit |
 | [lowbyteproductions/bare-metal-series](https://github.com/lowbyteproductions/bare-metal-series) | YouTube Series | **NEW** - STM32 Cortex-M4 bare metal firmware dev: bootloader, signed FW, security bypass |
 
